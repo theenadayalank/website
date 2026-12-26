@@ -1,4 +1,4 @@
-# www.theenadayalan.netlify.app
+# <www.theenadayalan.netlify.app>
 
 Portfolio and blog built with Next.js 14 (App Router), React 18, Tailwind CSS, and TypeScript.
 
@@ -13,7 +13,7 @@ Portfolio and blog built with Next.js 14 (App Router), React 18, Tailwind CSS, a
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) 18+
+- [Node.js](https://nodejs.org/) 26 (pinned in `.nvmrc`; run `nvm use`)
 - [pnpm](https://pnpm.io/) (`npm install -g pnpm`)
 
 ## Installation
